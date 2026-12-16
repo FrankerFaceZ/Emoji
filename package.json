@@ -26,11 +26,11 @@
 		"emojibase": "18.0.0",
 		"emojibase-data": "18.0.0",
 		"fastest-levenshtein": "^1.0.16",
-		"fflate": "^0.8.3",
-		"sharp": "^0.35.5"
+		"fflate": "^0.8.4",
+		"sharp": "^0.35.6"
 	},
 	"devDependencies": {
-		"@types/node": "^26.6.6",
+		"@types/node": "^26.6.12",
 		"typescript": "^7.0.2"
 	}
 }
